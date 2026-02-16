@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ecozy Craft Organizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h2>Ecozy 🌱</h2>
+    <ul>
+        <li><a href="#" onclick="scrollToSection('home')">Home</a></li>
+        <li><a href="#" onclick="scrollToSection('features')">Features</a></li>
+        <li><a href="#" onclick="scrollToSection('shop')">Shop</a></li>
+        <li><a href="#" onclick="scrollToSection('contact')">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+        <button onclick="toggleDarkMode()">🌙</button>
+        <span>🛒 <span id="cartCount">0</span></span>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h1>Ecozy Craft Organizer</h1>
+    <p>Sustainable. Customizable. Perfect for Small Spaces.</p>
+    <button onclick="scrollToSection('shop')">Shop Now</button>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <h2>Why Ecozy?</h2>
+    <div class="features-container">
+        <div class="card">
+            <h3>♻ Eco-Friendly</h3>
+            <p>Made from recycled paper pulp.</p>
+        </div>
+        <div class="card">
+            <h3>🎨 Customizable</h3>
+            <p>Choose size and color.</p>
+        </div>
+        <div class="card">
+            <h3>🏠 Lightweight</h3>
+            <p>Perfect for students and renters.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+    <h2>Customize & Order</h2>
+
+    <label>Size:</label>
+    <select id="size">
+        <option value="Small">Small - ₱199</option>
+        <option value="Medium">Medium - ₱299</option>
+        <option value="Large">Large - ₱399</option>
+    </select>
+
+    <label>Color:</label>
+    <select id="color">
+        <option>Natural</option>
+        <option>Brown</option>
+        <option>White</option>
+    </select>
+
+    <label>Quantity:</label>
+    <input type="number" id="quantity" value="1" min="1">
+
+    <h3>Total: ₱<span id="totalPrice">199</span></h3>
+
+    <button onclick="calculateTotal()">Calculate</button>
+    <button onclick="addToCart()">Add to Cart</button>
+
+    <p id="orderMessage"></p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button onclick="sendMessage()">Send Message</button>
+    <p id="contactMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Ecozy Craft Organizer 🌿</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

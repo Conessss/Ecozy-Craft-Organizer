@@ -1,0 +1,196 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hidden before animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+
+/* When visible */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f3;
+    transition: 0.3s;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #2f5d50;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    padding: 5px 0;
+}
+
+/* Animated underline */
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #d4a373;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+
+.nav-right {
+    display: flex;
+    gap: 15px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #3a7d6f;
+    color: white;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: beige;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+button {
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    background: #2f5d50;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    min-width: 120px;
+}
+
+/* Hover effect */
+button:hover {
+    background: #1f4035;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Click effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Make buttons responsive */
+@media (max-width: 768px) {
+    button {
+        width: 90%;
+        max-width: 300px;
+        display: block;
+        margin: 15px auto;
+    }
+}
+
+
+input, select, textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 200px;
+}
+
+/* DARK MODE */
+.dark {
+    background-color: #1c1c1c;
+    color: white;
+}
+
+.dark nav {
+    background: #111;
+}
+
+.dark .card {
+    background: #333;
+    color: white;
+}
+
+footer {
+    background: #2f5d50;
+    color: white;
+    padding: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.nav-right button {
+    padding: 8px 15px;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    nav ul li a {
+        display: block;
+        width: 100%;
+    }
+}
+button {
+    background: linear-gradient(135deg, #2f5d50, #3a7d6f);
+}
